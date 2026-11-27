@@ -42,7 +42,7 @@ Ressalte-se a natureza interconectividade desses recursos. Um recurso 'condition
 
 Todos os dados aqui expostos são fictícios, gerados em inteligência artificial, para testes iniciais.
 
-Limitações:
+## Limitações:
 
 Este módulo não está integrado com nenhum tipo de prontuário eletrônico. Ademais, ainda não há um servidor ou banco de dados dedicado à esses dados, o que limita a possibilidade de testes de sua arquitetura. Assinala-se aqui essas deficiências, também como propostas de futuras melhorias para outros testes.
 
