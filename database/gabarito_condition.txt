@@ -1,0 +1,128 @@
+===============================================================================
+GABARITO — Conditions FHIR (HIV + Infecções Oportunistas)
+Dataset de teste: 100 pacientes | Data de referência: 2026-11-27
+Seed: 20261127 | Sistema de codificação: ICD-10 (CID-10 BR)
+===============================================================================
+
+RESUMO:
+  Pacientes sem HIV:             30
+  Pacientes com HIV:             70
+    Só HIV (sem IOs):            38
+    Só IOs prévias (resolved):   10
+    Só IOs ativas (active):      10
+    Mistos (ativa + prévia):     12
+  Total de Conditions:          130
+    HIV :  70  (70 ativas, 0 prévias)
+    NTX :  20  (10 ativas, 10 prévias)
+    TB  :  20  (10 ativas, 10 prévias)
+    PCP :  20  (10 ativas, 10 prévias)
+
+Legenda: NTX=neurotoxoplasmose, TB=tuberculose, PCP=pneumocistose.
+IDs listados são os ids lógicos FHIR (Patient/patient-NNNN).
+
+===============================================================================
+1. PACIENTES SEM HIV (n=30)
+===============================================================================
+  patient-0006, patient-0009, patient-0013, patient-0014, patient-0017, patient-0021, patient-0024, patient-0027,
+  patient-0033, patient-0034, patient-0035, patient-0036, patient-0037, patient-0038, patient-0039, patient-0041,
+  patient-0053, patient-0058, patient-0061, patient-0064, patient-0065, patient-0066, patient-0074, patient-0076,
+  patient-0077, patient-0079, patient-0084, patient-0091, patient-0096, patient-0099
+
+===============================================================================
+2. PACIENTES COM HIV (n=70)
+===============================================================================
+
+-------------------------------------------------------------------------------
+2.1 Só HIV — sem infecções oportunistas (n=38)
+-------------------------------------------------------------------------------
+  patient-0001, patient-0011, patient-0018, patient-0020, patient-0022, patient-0023, patient-0025, patient-0028,
+  patient-0029, patient-0030, patient-0032, patient-0040, patient-0043, patient-0048, patient-0049, patient-0054,
+  patient-0055, patient-0056, patient-0057, patient-0059, patient-0060, patient-0062, patient-0063, patient-0068,
+  patient-0069, patient-0070, patient-0071, patient-0072, patient-0073, patient-0075, patient-0080, patient-0081,
+  patient-0085, patient-0089, patient-0092, patient-0094, patient-0095, patient-0100
+
+-------------------------------------------------------------------------------
+2.2 Com história PRÉVIA de IO(s) [resolved, sem ativa] (n=10)
+-------------------------------------------------------------------------------
+  > NTX:
+      patient-0002  — NTX=cond-ntx-0006 (onset 2023-02-09, abatement 2023-05-23)
+      patient-0046  — NTX=cond-ntx-0010 (onset 2024-08-31, abatement 2024-11-10)
+  > TB:
+      patient-0004  — TB=cond-tb-0006 (onset 2014-04-10, abatement 2014-05-18)
+      patient-0050  — TB=cond-tb-0010 (onset 2020-04-21, abatement 2020-06-18)
+  > PCP:
+      patient-0005  — PCP=cond-pcp-0006 (onset 2016-09-06, abatement 2016-11-24)
+      patient-0097  — PCP=cond-pcp-0010 (onset 2017-04-30, abatement 2017-06-19)
+  > NTX+TB:
+      patient-0008  — NTX=cond-ntx-0007 (onset 2019-10-19, abatement 2019-11-29); TB=cond-tb-0007 (onset 2021-06-07, abatement 2021-09-28)
+  > NTX+PCP:
+      patient-0019  — NTX=cond-ntx-0008 (onset 2018-12-25, abatement 2019-01-28); PCP=cond-pcp-0007 (onset 2014-07-26, abatement 2014-10-01)
+  > TB+PCP:
+      patient-0026  — TB=cond-tb-0008 (onset 2016-03-07, abatement 2016-05-19); PCP=cond-pcp-0008 (onset 2015-03-24, abatement 2015-05-27)
+  > NTX+TB+PCP:
+      patient-0045  — NTX=cond-ntx-0009 (onset 2024-03-31, abatement 2024-06-21); TB=cond-tb-0009 (onset 2015-06-04, abatement 2015-08-27); PCP=cond-pcp-0009 (onset 2022-08-31, abatement 2022-10-15)
+
+-------------------------------------------------------------------------------
+2.3 Com IO(s) ATIVA(s) [active, sem prévia] (n=10)
+-------------------------------------------------------------------------------
+  > NTX:
+      patient-0012  — NTX=cond-ntx-0001 (onset 2026-10-19)
+      patient-0088  — NTX=cond-ntx-0005 (onset 2026-09-01)
+  > TB:
+      patient-0015  — TB=cond-tb-0001 (onset 2026-10-19)
+      patient-0090  — TB=cond-tb-0005 (onset 2026-09-10)
+  > PCP:
+      patient-0031  — PCP=cond-pcp-0001 (onset 2026-11-18)
+      patient-0093  — PCP=cond-pcp-0005 (onset 2026-11-09)
+  > NTX+TB:
+      patient-0042  — NTX=cond-ntx-0002 (onset 2026-09-16); TB=cond-tb-0002 (onset 2026-11-14)
+  > NTX+PCP:
+      patient-0047  — NTX=cond-ntx-0003 (onset 2026-09-12); PCP=cond-pcp-0002 (onset 2026-10-28)
+  > TB+PCP:
+      patient-0082  — TB=cond-tb-0003 (onset 2026-09-28); PCP=cond-pcp-0003 (onset 2026-10-22)
+  > NTX+TB+PCP:
+      patient-0086  — NTX=cond-ntx-0004 (onset 2026-10-31); TB=cond-tb-0004 (onset 2026-11-20); PCP=cond-pcp-0004 (onset 2026-09-20)
+
+-------------------------------------------------------------------------------
+2.4 MISTOS — ≥1 IO ativa E ≥1 IO prévia (n=12)
+-------------------------------------------------------------------------------
+  patient-0003:
+      ATIVA:  NTX=cond-ntx-0011 (onset 2026-09-21)
+      PRÉVIA: TB=cond-tb-0011 (onset 2014-05-23, abatement 2014-08-24)
+  patient-0007:
+      ATIVA:  NTX=cond-ntx-0012 (onset 2026-10-07)
+      PRÉVIA: PCP=cond-pcp-0011 (onset 2016-08-11, abatement 2016-11-26)
+  patient-0010:
+      ATIVA:  TB=cond-tb-0012 (onset 2026-10-05)
+      PRÉVIA: NTX=cond-ntx-0013 (onset 2015-03-17, abatement 2015-05-27)
+  patient-0016:
+      ATIVA:  TB=cond-tb-0013 (onset 2026-09-23)
+      PRÉVIA: PCP=cond-pcp-0012 (onset 2014-10-28, abatement 2015-01-11)
+  patient-0044:
+      ATIVA:  PCP=cond-pcp-0013 (onset 2026-09-20)
+      PRÉVIA: NTX=cond-ntx-0014 (onset 2023-09-06, abatement 2023-10-22)
+  patient-0051:
+      ATIVA:  PCP=cond-pcp-0014 (onset 2026-09-20)
+      PRÉVIA: TB=cond-tb-0014 (onset 2017-03-24, abatement 2017-06-02)
+  patient-0052:
+      ATIVA:  NTX=cond-ntx-0015 (onset 2026-11-16); TB=cond-tb-0015 (onset 2026-09-14)
+      PRÉVIA: PCP=cond-pcp-0015 (onset 2022-02-22, abatement 2022-04-06)
+  patient-0067:
+      ATIVA:  NTX=cond-ntx-0016 (onset 2026-09-07); PCP=cond-pcp-0016 (onset 2026-10-11)
+      PRÉVIA: TB=cond-tb-0016 (onset 2016-03-20, abatement 2016-06-19)
+  patient-0078:
+      ATIVA:  PCP=cond-pcp-0017 (onset 2026-10-10); TB=cond-tb-0017 (onset 2026-11-11)
+      PRÉVIA: NTX=cond-ntx-0017 (onset 2021-08-26, abatement 2021-11-19)
+  patient-0083:
+      ATIVA:  NTX=cond-ntx-0018 (onset 2026-10-02)
+      PRÉVIA: PCP=cond-pcp-0018 (onset 2024-09-06, abatement 2024-11-04); TB=cond-tb-0018 (onset 2019-04-25, abatement 2019-08-02)
+  patient-0087:
+      ATIVA:  TB=cond-tb-0019 (onset 2026-08-30)
+      PRÉVIA: NTX=cond-ntx-0019 (onset 2017-10-04, abatement 2017-11-24); PCP=cond-pcp-0019 (onset 2014-10-10, abatement 2014-12-10)
+  patient-0098:
+      ATIVA:  PCP=cond-pcp-0020 (onset 2026-09-28)
+      PRÉVIA: NTX=cond-ntx-0020 (onset 2017-01-12, abatement 2017-03-28); TB=cond-tb-0020 (onset 2018-10-31, abatement 2019-02-14)
+
+===============================================================================
+FIM DO GABARITO
+===============================================================================

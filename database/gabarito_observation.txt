@@ -1,0 +1,193 @@
+===============================================================================
+GABARITO — Observations de CD4+ (apenas pacientes HIV+)
+Dataset de teste | Data de referência: 2026-11-27
+Seed: 20261128 | LOINC: 2060-9 (absoluto), 24467-3 (percentual)
+UCUM: /uL (absoluto, 1 mm³ = 1 uL), % (percentual)
+Corte <= : 200 dispara PCP primária, 100 dispara NTX primária, 350 dispara ILT primária.
+===============================================================================
+
+CROSS-TAB: banda de CD4 (último exame) x grupo clínico
+  (pacientes sem nenhum exame contam na coluna 's/exame')
+
+  banda             solo   ativa  previa   mista  s/exame  total
+  --------------------------------------------------------------
+  A (≥350)            12       1       3       1        0     17
+  B (200-349)          9       1       2       2        2     16
+  C (100-199)          6       2       2       3        2     15
+  D (50-99)            5       3       1       3        0     12
+  E (<50)              3       2       1       3        1     10
+  --------------------------------------------------------------
+  TOTAL               35       9       9      12        5     70
+
+STALE CASES — último exame com >3 meses de atraso (edge case do script)
+
+  pid           banda grupo     último CD4         data   dias
+  ------------------------------------------------------------
+  patient-0026  A     previa          1331   2025-06-28    517
+  patient-0086  D     ativa             92   2025-07-09    506
+  patient-0022  A     solo             554   2025-08-02    482
+  patient-0072  C     solo             143   2025-08-05    479
+  patient-0070  D     solo              74   2025-09-05    448
+  patient-0043  A     solo             744   2025-09-10    443
+  patient-0019  C     previa           121   2025-12-19    343
+  patient-0047  A     ativa           1457   2025-12-30    332
+  patient-0010  C     mista            149   2026-01-18    313
+  patient-0089  A     solo             584   2026-01-30    301
+  patient-0093  B     ativa            308   2026-05-22    189
+  patient-0003  C     mista            100   2026-06-29    151
+  patient-0048  A     solo             378   2026-07-22    128
+
+PACIENTES SEM NENHUM EXAME DE CD4 (edge case do script)
+
+  patient-0005  (previa, banda planejada B)
+  patient-0012  (ativa, banda planejada E)
+  patient-0040  (solo, banda planejada C)
+  patient-0057  (solo, banda planejada B)
+  patient-0081  (solo, banda planejada C)
+
+===============================================================================
+DETALHAMENTO POR FAIXA DE CD4 (último exame de cada paciente)
+===============================================================================
+
+-------------------------------------------------------------------------------
+Faixa A (≥350) (n=17)
+-------------------------------------------------------------------------------
+  > solo (n=12)
+      patient-0018  último=593 células/mm³ (20.8%) em 2026-11-04  | 2 exame(s): [666 (2025-09-21), 593 (2026-11-04)]
+      patient-0022  último=554 células/mm³ (16.2%) em 2025-08-02  | 2 exame(s): [547 (2024-04-13), 554 (2025-08-02)]
+      patient-0023  último=1244 células/mm³ (39.7%) em 2026-09-18  | 2 exame(s): [567 (2026-08-19), 1244 (2026-09-18)]
+      patient-0030  último=530 células/mm³ (16.5%) em 2026-10-06  | 1 exame(s): [530 (2026-10-06)]
+      patient-0032  último=562 células/mm³ (16.4%) em 2026-09-10  | 4 exame(s): [569 (2022-10-14), 337 (2024-05-18), 692 (2025-03-25), 562 (2026-09-10)]
+      patient-0043  último=744 células/mm³ (24.8%) em 2025-09-10  | 3 exame(s): [698 (2022-03-24), 387 (2024-01-25), 744 (2025-09-10)]
+      patient-0048  último=378 células/mm³ (13.3%) em 2026-07-22  | 1 exame(s): [378 (2026-07-22)]
+      patient-0049  último=682 células/mm³ (24.4%) em 2026-11-02  | 1 exame(s): [682 (2026-11-02)]
+      patient-0055  último=728 células/mm³ (21.8%) em 2026-11-06  | 3 exame(s): [403 (2023-12-05), 713 (2025-01-18), 728 (2026-11-06)]
+      patient-0059  último=785 células/mm³ (25.7%) em 2026-10-07  | 2 exame(s): [446 (2025-02-11), 785 (2026-10-07)]
+      patient-0089  último=584 células/mm³ (21.4%) em 2026-01-30  | 3 exame(s): [644 (2025-05-26), 560 (2025-08-12), 584 (2026-01-30)]
+      patient-0092  último=650 células/mm³ (23.6%) em 2026-10-19  | 2 exame(s): [1094 (2024-11-02), 650 (2026-10-19)]
+
+  > ativa (n=1)
+      patient-0047  último=1457 células/mm³ (51.4%) em 2025-12-30  | 3 exame(s): [513 (2024-06-29), 541 (2025-04-01), 1457 (2025-12-30)]
+
+  > previa (n=3)
+      patient-0002  último=412 células/mm³ (11.4%) em 2026-11-16  | 2 exame(s): [444 (2026-07-03), 412 (2026-11-16)]
+      patient-0026  último=1331 células/mm³ (43.7%) em 2025-06-28  | 2 exame(s): [1218 (2023-11-27), 1331 (2025-06-28)]
+      patient-0046  último=500 células/mm³ (13.9%) em 2026-09-08  | 2 exame(s): [442 (2026-02-20), 500 (2026-09-08)]
+
+  > mista (n=1)
+      patient-0051  último=466 células/mm³ (16.2%) em 2026-11-07  | 1 exame(s): [466 (2026-11-07)]
+
+
+-------------------------------------------------------------------------------
+Faixa B (200-349) (n=14)
+-------------------------------------------------------------------------------
+  > solo (n=9)
+      patient-0029  último=262 células/mm³ (8.1%) em 2026-11-10  | 1 exame(s): [262 (2026-11-10)]
+      patient-0054  último=248 células/mm³ (7.4%) em 2026-09-12  | 2 exame(s): [192 (2026-01-10), 248 (2026-09-12)]
+      patient-0060  último=263 células/mm³ (10.8%) em 2026-11-20  | 5 exame(s): [215 (2025-03-10), 273 (2025-09-12), 249 (2026-09-28), 284 (2026-10-13), 263 (2026-11-20)]
+      patient-0062  último=202 células/mm³ (8.9%) em 2026-10-08  | 2 exame(s): [176 (2026-04-16), 202 (2026-10-08)]
+      patient-0071  último=328 células/mm³ (11.9%) em 2026-10-10  | 1 exame(s): [328 (2026-10-10)]
+      patient-0073  último=265 células/mm³ (10.0%) em 2026-09-05  | 1 exame(s): [265 (2026-09-05)]
+      patient-0080  último=324 células/mm³ (13.6%) em 2026-10-06  | 1 exame(s): [324 (2026-10-06)]
+      patient-0085  último=256 células/mm³ (7.2%) em 2026-09-03  | 2 exame(s): [264 (2025-10-26), 256 (2026-09-03)]
+      patient-0094  último=270 células/mm³ (9.6%) em 2026-08-30  | 1 exame(s): [270 (2026-08-30)]
+
+  > ativa (n=1)
+      patient-0093  último=308 células/mm³ (10.7%) em 2026-05-22  | 1 exame(s): [308 (2026-05-22)]
+
+  > previa (n=2)
+      patient-0004  último=211 células/mm³ (5.3%) em 2026-10-31  | 2 exame(s): [207 (2025-11-25), 211 (2026-10-31)]
+      patient-0097  último=302 células/mm³ (9.5%) em 2026-10-30  | 1 exame(s): [302 (2026-10-30)]
+
+  > mista (n=2)
+      patient-0067  último=248 células/mm³ (10.3%) em 2026-11-17  | 2 exame(s): [162 (2025-08-22), 248 (2026-11-17)]
+      patient-0098  último=316 células/mm³ (10.4%) em 2026-09-19  | 3 exame(s): [257 (2025-03-13), 262 (2026-03-24), 316 (2026-09-19)]
+
+
+-------------------------------------------------------------------------------
+Faixa C (100-199) (n=13)
+-------------------------------------------------------------------------------
+  > solo (n=6)
+      patient-0011  último=168 células/mm³ (3.6%) em 2026-10-30  | 4 exame(s): [119 (2025-01-23), 140 (2026-04-20), 118 (2026-06-29), 168 (2026-10-30)]
+      patient-0020  último=182 células/mm³ (7.2%) em 2026-09-23  | 2 exame(s): [126 (2025-03-26), 182 (2026-09-23)]
+      patient-0056  último=166 células/mm³ (8.5%) em 2026-10-23  | 2 exame(s): [127 (2026-09-02), 166 (2026-10-23)]
+      patient-0063  último=175 células/mm³ (7.6%) em 2026-10-05  | 3 exame(s): [168 (2025-09-18), 26 (2026-08-24), 175 (2026-10-05)]
+      patient-0072  último=143 células/mm³ (2.7%) em 2025-08-05  | 1 exame(s): [143 (2025-08-05)]
+      patient-0095  último=122 células/mm³ (3.7%) em 2026-10-01  | 2 exame(s): [142 (2025-08-01), 122 (2026-10-01)]
+
+  > ativa (n=2)
+      patient-0015  último=144 células/mm³ (2.3%) em 2026-10-11  | 2 exame(s): [136 (2025-03-23), 144 (2026-10-11)]
+      patient-0088  último=112 células/mm³ (4.6%) em 2026-11-19  | 3 exame(s): [191 (2023-10-21), 60 (2025-09-11), 112 (2026-11-19)]
+
+  > previa (n=2)
+      patient-0019  último=121 células/mm³ (3.4%) em 2025-12-19  | 5 exame(s): [156 (2021-02-14), 157 (2021-12-05), 104 (2023-10-03), 148 (2024-06-05), 121 (2025-12-19)]
+      patient-0045  último=127 células/mm³ (7.0%) em 2026-10-30  | 2 exame(s): [57 (2025-08-26), 127 (2026-10-30)]
+
+  > mista (n=3)
+      patient-0003  último=100 células/mm³ (6.2%) em 2026-06-29  | 1 exame(s): [100 (2026-06-29)]
+      patient-0010  último=149 células/mm³ (3.9%) em 2026-01-18  | 3 exame(s): [131 (2023-11-05), 86 (2024-02-29), 149 (2026-01-18)]
+      patient-0052  último=193 células/mm³ (7.4%) em 2026-11-14  | 5 exame(s): [145 (2022-07-26), 161 (2024-03-02), 184 (2025-07-28), 68 (2025-10-10), 193 (2026-11-14)]
+
+
+-------------------------------------------------------------------------------
+Faixa D (50-99) (n=12)
+-------------------------------------------------------------------------------
+  > solo (n=5)
+      patient-0001  último=66 células/mm³ (1.3%) em 2026-10-12  | 3 exame(s): [16 (2025-10-10), 90 (2026-03-01), 66 (2026-10-12)]
+      patient-0068  último=60 células/mm³ (2.7%) em 2026-10-10  | 1 exame(s): [60 (2026-10-10)]
+      patient-0069  último=52 células/mm³ (4.1%) em 2026-09-03  | 2 exame(s): [1 (2024-11-16), 52 (2026-09-03)]
+      patient-0070  último=74 células/mm³ (3.1%) em 2025-09-05  | 2 exame(s): [37 (2024-12-11), 74 (2025-09-05)]
+      patient-0100  último=86 células/mm³ (3.5%) em 2026-09-16  | 3 exame(s): [9 (2024-04-18), 64 (2025-08-28), 86 (2026-09-16)]
+
+  > ativa (n=3)
+      patient-0042  último=88 células/mm³ (1.8%) em 2026-08-31  | 2 exame(s): [26 (2025-06-09), 88 (2026-08-31)]
+      patient-0082  último=74 células/mm³ (3.8%) em 2026-10-14  | 3 exame(s): [80 (2024-09-07), 74 (2025-08-19), 74 (2026-10-14)]
+      patient-0086  último=92 células/mm³ (1.8%) em 2025-07-09  | 3 exame(s): [81 (2023-11-21), 94 (2024-06-01), 92 (2025-07-09)]
+
+  > previa (n=1)
+      patient-0050  último=61 células/mm³ (4.9%) em 2026-09-08  | 1 exame(s): [61 (2026-09-08)]
+
+  > mista (n=3)
+      patient-0044  último=86 células/mm³ (4.5%) em 2026-10-06  | 1 exame(s): [86 (2026-10-06)]
+      patient-0078  último=63 células/mm³ (2.3%) em 2026-10-09  | 3 exame(s): [81 (2026-03-30), 87 (2026-08-21), 63 (2026-10-09)]
+      patient-0083  último=50 células/mm³ (1.0%) em 2026-10-01  | 4 exame(s): [70 (2023-04-13), 85 (2024-02-15), 17 (2024-12-15), 50 (2026-10-01)]
+
+
+-------------------------------------------------------------------------------
+Faixa E (<50) (n=9)
+-------------------------------------------------------------------------------
+  > solo (n=3)
+      patient-0025  último=8 células/mm³ (2.4%) em 2026-09-01  | 3 exame(s): [1 (2025-03-28), 7 (2026-04-13), 8 (2026-09-01)]
+      patient-0028  último=49 células/mm³ (1.0%) em 2026-08-31  | 1 exame(s): [49 (2026-08-31)]
+      patient-0075  último=20 células/mm³ (1.0%) em 2026-11-04  | 3 exame(s): [1 (2025-04-04), 6 (2025-04-24), 20 (2026-11-04)]
+
+  > ativa (n=2)
+      patient-0031  último=22 células/mm³ (3.4%) em 2026-09-17  | 1 exame(s): [22 (2026-09-17)]
+      patient-0090  último=43 células/mm³ (1.0%) em 2026-10-31  | 3 exame(s): [30 (2023-10-30), 1 (2025-07-16), 43 (2026-10-31)]
+
+  > previa (n=1)
+      patient-0008  último=8 células/mm³ (1.0%) em 2026-11-09  | 4 exame(s): [1 (2025-12-05), 12 (2026-02-11), 4 (2026-05-01), 8 (2026-11-09)]
+
+  > mista (n=3)
+      patient-0007  último=5 células/mm³ (1.0%) em 2026-10-13  | 4 exame(s): [1 (2023-11-19), 1 (2025-04-25), 1 (2025-12-27), 5 (2026-10-13)]
+      patient-0016  último=4 células/mm³ (1.0%) em 2026-09-05  | 3 exame(s): [1 (2023-11-01), 1 (2025-09-12), 4 (2026-09-05)]
+      patient-0087  último=11 células/mm³ (1.0%) em 2026-09-30  | 2 exame(s): [2 (2026-07-05), 11 (2026-09-30)]
+
+
+===============================================================================
+NOTAS
+===============================================================================
+1. Cada Observation contém: valueQuantity (CD4 absoluto, /uL) + component (%CD4).
+2. effectiveDateTime é a data da coleta; issued é a liberação do laudo.
+3. O script do módulo deve usar o exame mais recente (último em effectiveDateTime).
+4. Edge cases presentes:
+   - pacientes sem nenhum exame (ver seção 'PACIENTES SEM NENHUM EXAME');
+   - último exame com >3 meses de atraso (ver seção 'STALE CASES');
+   - IO ativa com CD4 alto (contraintuitivo) — sempre exames antigos;
+   - perda de seguimento com último CD4 > 200 (subconjunto dos stale).
+5. LOINC 24467-3 (percentual) não verificado em fonte canônica — irrelevante
+   para esta fase do script (apenas o absoluto é usado). Verificar em produção.
+
+===============================================================================
+FIM DO GABARITO
+===============================================================================

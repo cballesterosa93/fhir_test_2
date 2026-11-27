@@ -1,0 +1,4642 @@
+{
+  "resourceType": "Bundle",
+  "id": "patients-bundle-001",
+  "meta": {
+    "lastUpdated": "2026-11-27T00:00:00-03:00"
+  },
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "Patient/patient-0001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0001",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 001: João Grilo, sexo masculino, nascimento 2003-11-12, prontuário PR-00001.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00001"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Grilo",
+            "given": [
+              "João"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2003-11-12"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0002",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0002",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 002: Antonieta de Barros, sexo feminino, nascimento 2007-05-28, prontuário PR-00002.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00002"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Barros",
+            "given": [
+              "Antonieta",
+              "de"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2007-05-28"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0003",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0003",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 003: Fernão de Magalhães, sexo masculino, nascimento 1996-09-19, prontuário PR-00003.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00003"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Magalhães",
+            "given": [
+              "Fernão",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1996-09-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0004",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0004",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 004: Maria Bonita, sexo feminino, nascimento 2006-01-03, prontuário PR-00004.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00004"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bonita",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2006-01-03"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0005",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0005",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 005: Maria Torta, sexo feminino, nascimento 2003-08-13, prontuário PR-00005.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00005"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Torta",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2003-08-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0006",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0006",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 006: Chico Ciência, sexo masculino, nascimento 1997-04-19, prontuário PR-00006.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00006"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Ciência",
+            "given": [
+              "Chico"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1997-04-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0007",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0007",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 007: Zé Roela, sexo masculino, nascimento 1962-02-04, prontuário PR-00007.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00007"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Roela",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1962-02-04"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0008",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0008",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 008: Zumbi dos Palmares, sexo masculino, nascimento 1963-11-01, prontuário PR-00008.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00008"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Palmares",
+            "given": [
+              "Zumbi",
+              "dos"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1963-11-01"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0009",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0009",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 009: Pedro Álvares Cabral, sexo masculino, nascimento 2011-03-13, prontuário PR-00009.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00009"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Cabral",
+            "given": [
+              "Pedro",
+              "Álvares"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2011-03-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0010",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0010",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 010: Maria da Fé, sexo feminino, nascimento 1987-01-19, prontuário PR-00010.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00010"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Fé",
+            "given": [
+              "Maria",
+              "da"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1987-01-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0011",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0011",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 011: Maria Mole, sexo feminino, nascimento 1968-07-20, prontuário PR-00011.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00011"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Mole",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1968-07-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0012",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0012",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 012: Chico Bento, sexo masculino, nascimento 1978-03-23, prontuário PR-00012.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00012"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bento",
+            "given": [
+              "Chico"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1978-03-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0013",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0013",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 013: Luísa Mahin, sexo feminino, nascimento 2005-07-09, prontuário PR-00013.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00013"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Mahin",
+            "given": [
+              "Luísa"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-07-09"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0014",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0014",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 014: Ana Néri, sexo feminino, nascimento 1998-01-03, prontuário PR-00014.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00014"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Néri",
+            "given": [
+              "Ana"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1998-01-03"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0015",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0015",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 015: Zé da Manga, sexo masculino, nascimento 2010-04-18, prontuário PR-00015.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00015"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Manga",
+            "given": [
+              "Zé",
+              "da"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2010-04-18"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0016",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0016",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 016: Helena Kolody, sexo feminino, nascimento 1974-10-03, prontuário PR-00016.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00016"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Kolody",
+            "given": [
+              "Helena"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1974-10-03"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0017",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0017",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 017: Maria Esmeralda, sexo feminino, nascimento 1997-03-23, prontuário PR-00017.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00017"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Esmeralda",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1997-03-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0018",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0018",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 018: Rui Barbosa, sexo masculino, nascimento 1990-01-20, prontuário PR-00018.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00018"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Barbosa",
+            "given": [
+              "Rui"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1990-01-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0019",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0019",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 019: Cecília Meireles, sexo feminino, nascimento 2000-11-27, prontuário PR-00019.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00019"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Meireles",
+            "given": [
+              "Cecília"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2000-11-27"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0020",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0020",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 020: Dandara, sexo feminino, nascimento 2004-04-13, prontuário PR-00020.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00020"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Dandara"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2004-04-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0021",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0021",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 021: Pero Vaz de Caminha, sexo masculino, nascimento 2002-09-07, prontuário PR-00021.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00021"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Caminha",
+            "given": [
+              "Pero",
+              "Vaz",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2002-09-07"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0022",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0022",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 022: Maria Fumaça, sexo feminino, nascimento 1978-02-20, prontuário PR-00022.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00022"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Fumaça",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1978-02-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0023",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0023",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 023: Maria Compadecida, sexo feminino, nascimento 1995-07-07, prontuário PR-00023.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00023"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Compadecida",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1995-07-07"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0024",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0024",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 024: João das Couves, sexo masculino, nascimento 1988-10-21, prontuário PR-00024.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00024"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Couves",
+            "given": [
+              "João",
+              "das"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1988-10-21"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0025",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0025",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 025: Adalgisa Nery, sexo feminino, nascimento 2003-03-12, prontuário PR-00025.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00025"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Nery",
+            "given": [
+              "Adalgisa"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2003-03-12"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0026",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0026",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 026: Narcisa Amália, sexo feminino, nascimento 1997-05-04, prontuário PR-00026.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00026"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Amália",
+            "given": [
+              "Narcisa"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1997-05-04"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0027",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0027",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 027: Bárbara Heliodora, sexo feminino, nascimento 1996-08-18, prontuário PR-00027.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00027"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Heliodora",
+            "given": [
+              "Bárbara"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1996-08-18"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0028",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0028",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 028: Zé Carneiro, sexo masculino, nascimento 1995-10-14, prontuário PR-00028.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00028"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Carneiro",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1995-10-14"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0029",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0029",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 029: José de Anchieta, sexo masculino, nascimento 1952-08-16, prontuário PR-00029.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00029"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Anchieta",
+            "given": [
+              "José",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1952-08-16"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0030",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0030",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 030: Aleijadinho, sexo masculino, nascimento 1985-10-01, prontuário PR-00030.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00030"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Aleijadinho"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1985-10-01"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0031",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0031",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 031: Sicrano de Tal, sexo masculino, nascimento 1999-02-20, prontuário PR-00031.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00031"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tal",
+            "given": [
+              "Sicrano",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1999-02-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0032",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0032",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 032: Maria Perpétua, sexo feminino, nascimento 1987-07-26, prontuário PR-00032.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00032"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Perpétua",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1987-07-26"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0033",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0033",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 033: Zé das Couves, sexo masculino, nascimento 2002-11-01, prontuário PR-00033.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00033"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Couves",
+            "given": [
+              "Zé",
+              "das"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2002-11-01"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0034",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0034",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 034: Zé da Silva, sexo masculino, nascimento 1986-10-08, prontuário PR-00034.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00034"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Silva",
+            "given": [
+              "Zé",
+              "da"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1986-10-08"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0035",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0035",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 035: Maria Benedita, sexo feminino, nascimento 1977-12-17, prontuário PR-00035.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00035"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Benedita",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1977-12-17"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0036",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0036",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 036: Frei Caneca, sexo masculino, nascimento 2006-11-21, prontuário PR-00036.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00036"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Caneca",
+            "given": [
+              "Frei"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2006-11-21"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0037",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0037",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 037: Carolina Maria de Jesus, sexo feminino, nascimento 1981-08-02, prontuário PR-00037.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00037"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Jesus",
+            "given": [
+              "Carolina",
+              "Maria",
+              "de"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1981-08-02"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0038",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0038",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 038: Zé Pilintra, sexo masculino, nascimento 1998-01-10, prontuário PR-00038.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00038"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Pilintra",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1998-01-10"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0039",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0039",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 039: Tomé de Sousa, sexo masculino, nascimento 2002-04-11, prontuário PR-00039.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00039"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Sousa",
+            "given": [
+              "Tomé",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2002-04-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0040",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0040",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 040: Júlia Lopes de Almeida, sexo feminino, nascimento 2006-02-09, prontuário PR-00040.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00040"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Almeida",
+            "given": [
+              "Júlia",
+              "Lopes",
+              "de"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2006-02-09"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0041",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0041",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 041: Carlota Joaquina, sexo feminino, nascimento 1993-07-08, prontuário PR-00041.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00041"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Joaquina",
+            "given": [
+              "Carlota"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1993-07-08"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0042",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0042",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 042: Maria Cumbuca, sexo feminino, nascimento 2005-07-06, prontuário PR-00042.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00042"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Cumbuca",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-07-06"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0043",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0043",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 043: Duque de Caxias, sexo masculino, nascimento 2006-11-11, prontuário PR-00043.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00043"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Caxias",
+            "given": [
+              "Duque",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2006-11-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0044",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0044",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 044: Princesa Isabel, sexo feminino, nascimento 1992-04-11, prontuário PR-00044.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00044"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Isabel",
+            "given": [
+              "Princesa"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-04-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0045",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0045",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 045: Castro Alves, sexo masculino, nascimento 1999-03-23, prontuário PR-00045.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00045"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Alves",
+            "given": [
+              "Castro"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1999-03-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0046",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0046",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 046: Machado de Assis, sexo masculino, nascimento 2005-01-16, prontuário PR-00046.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00046"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Assis",
+            "given": [
+              "Machado",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2005-01-16"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0047",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0047",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 047: Maria Quitéria, sexo feminino, nascimento 1988-05-19, prontuário PR-00047.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00047"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Quitéria",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1988-05-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0048",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0048",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 048: Cora Coralina, sexo feminino, nascimento 1980-10-06, prontuário PR-00048.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00048"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Coralina",
+            "given": [
+              "Cora"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1980-10-06"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0049",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0049",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 049: Maria Esmola, sexo feminino, nascimento 1989-02-11, prontuário PR-00049.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00049"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Esmola",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1989-02-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0050",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0050",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 050: Carmen Miranda, sexo feminino, nascimento 1986-04-10, prontuário PR-00050.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00050"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Miranda",
+            "given": [
+              "Carmen"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1986-04-10"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0051",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0051",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 051: João de Barro, sexo masculino, nascimento 2006-06-02, prontuário PR-00051.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00051"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Barro",
+            "given": [
+              "João",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2006-06-02"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0052",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0052",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 052: Tiradentes, sexo masculino, nascimento 1970-03-28, prontuário PR-00052.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00052"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tiradentes"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1970-03-28"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0053",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0053",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 053: Américo Vespúcio, sexo masculino, nascimento 2005-09-06, prontuário PR-00053.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00053"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Vespúcio",
+            "given": [
+              "Américo"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2005-09-06"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0054",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0054",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 054: Zé Bonifácio, sexo masculino, nascimento 1996-05-11, prontuário PR-00054.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00054"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bonifácio",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1996-05-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0055",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0055",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 055: Mem de Sá, sexo masculino, nascimento 1996-10-15, prontuário PR-00055.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00055"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Sá",
+            "given": [
+              "Mem",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1996-10-15"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0056",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0056",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 056: Bertha Lutz, sexo feminino, nascimento 1999-12-24, prontuário PR-00056.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00056"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Lutz",
+            "given": [
+              "Bertha"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1999-12-24"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0057",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0057",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 057: Barão de Mauá, sexo masculino, nascimento 1963-02-23, prontuário PR-00057.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00057"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Mauá",
+            "given": [
+              "Barão",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1963-02-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0058",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0058",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 058: João Cara-de-Pau, sexo masculino, nascimento 1996-04-11, prontuário PR-00058.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00058"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Cara-de-Pau",
+            "given": [
+              "João"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1996-04-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0059",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0059",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 059: João Sem Medo, sexo masculino, nascimento 1994-04-16, prontuário PR-00059.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00059"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Medo",
+            "given": [
+              "João",
+              "Sem"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1994-04-16"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0060",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0060",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 060: Maria Ninguém, sexo feminino, nascimento 1992-06-19, prontuário PR-00060.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00060"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Ninguém",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-06-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0061",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0061",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 061: Maria Bola, sexo feminino, nascimento 1988-03-09, prontuário PR-00061.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00061"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bola",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1988-03-09"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0062",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0062",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 062: Zé Carijó, sexo masculino, nascimento 2008-08-18, prontuário PR-00062.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00062"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Carijó",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2008-08-18"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0063",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0063",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 063: Nísia Floresta, sexo feminino, nascimento 1982-04-10, prontuário PR-00063.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00063"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Floresta",
+            "given": [
+              "Nísia"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1982-04-10"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0064",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0064",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 064: Maria Gorda, sexo feminino, nascimento 1996-09-11, prontuário PR-00064.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00064"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Gorda",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1996-09-11"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0065",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0065",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 065: Bibi Ferreira, sexo feminino, nascimento 2005-04-03, prontuário PR-00065.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00065"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Ferreira",
+            "given": [
+              "Bibi"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-04-03"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0066",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0066",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 066: Maria Eulália, sexo feminino, nascimento 1995-02-08, prontuário PR-00066.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00066"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Eulália",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1995-02-08"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0067",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0067",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 067: Tarsila do Amaral, sexo feminino, nascimento 1992-05-12, prontuário PR-00067.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00067"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Amaral",
+            "given": [
+              "Tarsila",
+              "do"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-05-12"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0068",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0068",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 068: Chica da Silva, sexo feminino, nascimento 2003-10-20, prontuário PR-00068.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00068"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Silva",
+            "given": [
+              "Chica",
+              "da"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2003-10-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0069",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0069",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 069: Filomena de Tal, sexo feminino, nascimento 2006-10-12, prontuário PR-00069.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00069"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tal",
+            "given": [
+              "Filomena",
+              "de"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2006-10-12"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0070",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0070",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 070: Maria Balbina, sexo feminino, nascimento 2003-06-27, prontuário PR-00070.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00070"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Balbina",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2003-06-27"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0071",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0071",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 071: Rita Lobato, sexo feminino, nascimento 1992-02-13, prontuário PR-00071.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00071"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Lobato",
+            "given": [
+              "Rita"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-02-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0072",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0072",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 072: Maria Zefinha, sexo feminino, nascimento 2005-04-28, prontuário PR-00072.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00072"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Zefinha",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-04-28"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0073",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0073",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 073: Fernão Dias Paes, sexo masculino, nascimento 1970-10-17, prontuário PR-00073.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00073"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Paes",
+            "given": [
+              "Fernão",
+              "Dias"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1970-10-17"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0074",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0074",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 074: Dona Beija, sexo feminino, nascimento 1986-09-05, prontuário PR-00074.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00074"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Beija",
+            "given": [
+              "Dona"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1986-09-05"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0075",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0075",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 075: Chiquinha Gonzaga, sexo feminino, nascimento 1991-09-19, prontuário PR-00075.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00075"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Gonzaga",
+            "given": [
+              "Chiquinha"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1991-09-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0076",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0076",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 076: Maria Filomena, sexo feminino, nascimento 1972-03-17, prontuário PR-00076.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00076"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Filomena",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1972-03-17"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0077",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0077",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 077: Maria Passarinho, sexo feminino, nascimento 1989-10-17, prontuário PR-00077.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00077"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Passarinho",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1989-10-17"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0078",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0078",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 078: Beltrano de Tal, sexo masculino, nascimento 2001-02-03, prontuário PR-00078.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00078"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tal",
+            "given": [
+              "Beltrano",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2001-02-03"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0079",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0079",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 079: João Ninguém, sexo masculino, nascimento 1997-08-20, prontuário PR-00079.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00079"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Ninguém",
+            "given": [
+              "João"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1997-08-20"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0080",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0080",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 080: Zé Bigorna, sexo masculino, nascimento 2005-07-05, prontuário PR-00080.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00080"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bigorna",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2005-07-05"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0081",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0081",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 081: Maria Zilda, sexo feminino, nascimento 1977-10-28, prontuário PR-00081.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00081"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Zilda",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1977-10-28"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0082",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0082",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 082: Anita Garibaldi, sexo feminino, nascimento 1941-01-08, prontuário PR-00082.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00082"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Garibaldi",
+            "given": [
+              "Anita"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1941-01-08"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0083",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0083",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 083: Fulano de Tal, sexo masculino, nascimento 1989-03-05, prontuário PR-00083.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00083"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tal",
+            "given": [
+              "Fulano",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1989-03-05"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0084",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0084",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 084: Fernão de Noronha, sexo masculino, nascimento 2006-02-12, prontuário PR-00084.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00084"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Noronha",
+            "given": [
+              "Fernão",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2006-02-12"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0085",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0085",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 085: Maria da Penha, sexo feminino, nascimento 2007-10-13, prontuário PR-00085.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00085"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Penha",
+            "given": [
+              "Maria",
+              "da"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2007-10-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0086",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0086",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 086: Henriqueta Lisboa, sexo feminino, nascimento 1965-10-23, prontuário PR-00086.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00086"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Lisboa",
+            "given": [
+              "Henriqueta"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1965-10-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0087",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0087",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 087: Maria das Couves, sexo feminino, nascimento 1998-06-08, prontuário PR-00087.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00087"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Couves",
+            "given": [
+              "Maria",
+              "das"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1998-06-08"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0088",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0088",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 088: Zé da Estiva, sexo masculino, nascimento 2000-07-06, prontuário PR-00088.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00088"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Estiva",
+            "given": [
+              "Zé",
+              "da"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2000-07-06"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0089",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0089",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 089: João Bidu, sexo masculino, nascimento 1993-07-22, prontuário PR-00089.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00089"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Bidu",
+            "given": [
+              "João"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1993-07-22"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0090",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0090",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 090: Antônio Raposo Tavares, sexo masculino, nascimento 2003-08-10, prontuário PR-00090.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00090"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Tavares",
+            "given": [
+              "Antônio",
+              "Raposo"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2003-08-10"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0091",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0091",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 091: Martim Afonso de Sousa, sexo masculino, nascimento 1996-01-13, prontuário PR-00091.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00091"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Sousa",
+            "given": [
+              "Martim",
+              "Afonso",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1996-01-13"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0092",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0092",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 092: Maria Sapeca, sexo feminino, nascimento 1982-02-28, prontuário PR-00092.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00092"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Sapeca",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1982-02-28"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0093",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0093",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 093: Manuel da Nóbrega, sexo masculino, nascimento 2007-01-19, prontuário PR-00093.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00093"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Nóbrega",
+            "given": [
+              "Manuel",
+              "da"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2007-01-19"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0094",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0094",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 094: Tonhão da Esquina, sexo masculino, nascimento 1995-03-02, prontuário PR-00094.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00094"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Esquina",
+            "given": [
+              "Tonhão",
+              "da"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1995-03-02"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0095",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0095",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 095: Tião Macalé, sexo masculino, nascimento 1993-02-05, prontuário PR-00095.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00095"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Macalé",
+            "given": [
+              "Tião"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1993-02-05"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0096",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0096",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 096: Dona Cabeça, sexo feminino, nascimento 1998-05-27, prontuário PR-00096.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00096"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Cabeça",
+            "given": [
+              "Dona"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1998-05-27"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0097",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0097",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 097: Gregório de Matos, sexo masculino, nascimento 1988-06-23, prontuário PR-00097.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00097"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Matos",
+            "given": [
+              "Gregório",
+              "de"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1988-06-23"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0098",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0098",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 098: Domingos Jorge Velho, sexo masculino, nascimento 1988-04-07, prontuário PR-00098.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00098"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Velho",
+            "given": [
+              "Domingos",
+              "Jorge"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1988-04-07"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0099",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0099",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 099: Dona Leopoldina, sexo feminino, nascimento 2006-09-02, prontuário PR-00099.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00099"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Leopoldina",
+            "given": [
+              "Dona"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2006-09-02"
+      }
+    },
+    {
+      "fullUrl": "Patient/patient-0100",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-0100",
+        "meta": {
+          "lastUpdated": "2026-11-27T00:00:00-03:00",
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Registro 100: Zé Ninguém, sexo masculino, nascimento 1941-11-04, prontuário PR-00100.</div>"
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical record number"
+                }
+              ],
+              "text": "Número de prontuário"
+            },
+            "system": "https://instituicao.org.br/fhir/sid/numero-prontuario",
+            "value": "PR-00100"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "family": "Ninguém",
+            "given": [
+              "Zé"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1941-11-04"
+      }
+    }
+  ]
+}
