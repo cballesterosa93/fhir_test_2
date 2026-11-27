@@ -1,0 +1,153 @@
+===============================================================================
+GABARITO — MedicationRequests de profilaxia (PCP/NTX/ILTB) em HIV+
+Dataset de teste | Data de referência: 2026-11-27
+Seed: 20261129
+===============================================================================
+
+REGRAS DE INDICAÇÃO (ground truth):
+  PCP 1ª  : sem PCP ativa, sem PCP prévia, CD4 <= 200 -> SMX/TMP 3x/sem
+  PCP 2ª  : sem PCP ativa, COM PCP prévia, CD4 <= 200 -> SMX/TMP 3x/sem
+  NTX 1ª  : sem NTX ativa, sem NTX prévia, CD4 <= 100 -> SMX/TMP 1x/dia
+  NTX 2ª  : sem NTX ativa, COM NTX prévia, CD4 <= 200 -> SMX/TMP 3x/sem
+  ILTB    : sem TB ativa, CD4 <= 350
+           -> 3HP (rifapentina 900mg + isoniazida 900mg, 1x/sem, 12 doses) [preferencial]
+           -> 6H  (isoniazida 300mg, 1x/dia, 6 meses) [alternativa]
+Overrides clínicos:
+  - IO ativa -> sem profilaxia para aquela IO
+  - Sem CD4  -> sem indicação avaliável
+Deduplicação SMX/TMP:
+  - NTX 1ª (diária) + PCP -> 1 MR diária (cobre ambas)
+  - NTX 2ª (3x/sem) + PCP -> 1 MR 3x/sem (cobre ambas)
+Conformidade: ~85% das indicações prescritas; 6 sobre-prescrições intencionais.
+
+===============================================================================
+CROSS-TAB: indicação x status de prescrição
+===============================================================================
+  indicação     indicados  prescritos   %conf
+  -----------------------------------------
+  PCP1                 22          21     95%
+  PCP2                  7           6     86%
+  NTX1                 13          13    100%
+  NTX2                  7           2     29%
+  ILTB                 38          36     95%
+
+===============================================================================
+NÃO-CONFORMIDADES DETALHADAS
+===============================================================================
+
+Sub-prescrições (n=4):
+  patient-0008  CD4=8       previa  SUB-PRESCRIÇÃO: NTX 2ª + PCP 1ª indicada(s), SMX/TMP 3x/sem não prescrita
+  patient-0019  CD4=121     previa  SUB-PRESCRIÇÃO: NTX 2ª + PCP 2ª indicada(s), SMX/TMP 3x/sem não prescrita
+  patient-0044  CD4=86      mista   SUB-PRESCRIÇÃO: ILTB indicada, nenhum esquema prescrito
+  patient-0050  CD4=61      previa  SUB-PRESCRIÇÃO: ILTB indicada, nenhum esquema prescrito
+
+Sobre-prescrições (n=6):
+  patient-0005  CD4=s/CD4   previa  SOBRE-PRESCRIÇÃO: SMX/TMP prescrita sem indicação (sem PCP/NTX indicada)
+  patient-0012  CD4=s/CD4   ativa   SOBRE-PRESCRIÇÃO: SMX/TMP prescrita sem indicação (sem PCP/NTX indicada)
+  patient-0046  CD4=500     previa  SOBRE-PRESCRIÇÃO: 3HP prescrito sem indicação (CD4 > 350 ou TB ativa)
+  patient-0051  CD4=466     mista   SOBRE-PRESCRIÇÃO: SMX/TMP prescrita sem indicação (sem PCP/NTX indicada)
+  patient-0059  CD4=785     solo    SOBRE-PRESCRIÇÃO: 3HP prescrito sem indicação (CD4 > 350 ou TB ativa)
+  patient-0081  CD4=s/CD4   solo    SOBRE-PRESCRIÇÃO: 3HP prescrito sem indicação (CD4 > 350 ou TB ativa)
+
+===============================================================================
+DETALHAMENTO POR PACIENTE (HIV+)
+===============================================================================
+
+  pid           grupo     CD4ativas        prévias       indicações                      prescrito
+  ----------------------------------------------------------------------------------------------------
+  patient-0001  solo       66  —           —           PCP1,NTX1,ILTB(6H)            SMX/TMP 1x/dia + 6H
+  patient-0002  previa    412  —           NTX         —                             —
+  patient-0003  mista     100  NTX         TB          PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0004  previa    211  —           TB          ILTB(3HP)                     3HP
+  patient-0005  previa      —  —           PCP         —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0007  mista       5  NTX         PCP         PCP2,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0008  previa      8  —           NTX,TB      PCP1,NTX2,ILTB(3HP)           3HP  <<< SUB-PRESCRIÇÃO
+  patient-0010  mista     149  TB          NTX         PCP1,NTX2                     SMX/TMP 3x/sem
+  patient-0011  solo      168  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0012  ativa       —  NTX         —           —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0015  ativa     144  TB          —           PCP1                          SMX/TMP 3x/sem
+  patient-0016  mista       4  TB          PCP         PCP2,NTX1                     SMX/TMP 1x/dia
+  patient-0018  solo      593  —           —           —                             —
+  patient-0019  previa    121  —           NTX,PCP     PCP2,NTX2,ILTB(3HP)           3HP  <<< SUB-PRESCRIÇÃO
+  patient-0020  solo      182  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0022  solo      554  —           —           —                             —
+  patient-0023  solo     1244  —           —           —                             —
+  patient-0025  solo        8  —           —           PCP1,NTX1,ILTB(6H)            SMX/TMP 1x/dia + 6H
+  patient-0026  previa   1331  —           PCP,TB      —                             —
+  patient-0028  solo       49  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+  patient-0029  solo      262  —           —           ILTB(3HP)                     3HP
+  patient-0030  solo      530  —           —           —                             —
+  patient-0031  ativa      22  PCP         —           NTX1,ILTB(6H)                 SMX/TMP 1x/dia + 6H
+  patient-0032  solo      562  —           —           —                             —
+  patient-0040  solo        —  —           —           —                             —
+  patient-0042  ativa      88  NTX,TB      —           PCP1                          SMX/TMP 3x/sem
+  patient-0043  solo      744  —           —           —                             —
+  patient-0044  mista      86  PCP         NTX         NTX2,ILTB                     SMX/TMP 3x/sem  <<< SUB-PRESCRIÇÃO
+  patient-0045  previa    127  —           NTX,PCP,TB  PCP2,NTX2,ILTB(3HP)           SMX/TMP 3x/sem + 3HP
+  patient-0046  previa    500  —           NTX         —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0047  ativa    1457  NTX,PCP     —           —                             —
+  patient-0048  solo      378  —           —           —                             —
+  patient-0049  solo      682  —           —           —                             —
+  patient-0050  previa     61  —           TB          PCP1,NTX1,ILTB                SMX/TMP 1x/dia  <<< SUB-PRESCRIÇÃO
+  patient-0051  mista     466  PCP         TB          —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0052  mista     193  NTX,TB      PCP         PCP2                          SMX/TMP 3x/sem
+  patient-0054  solo      248  —           —           ILTB(3HP)                     3HP
+  patient-0055  solo      728  —           —           —                             —
+  patient-0056  solo      166  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0057  solo        —  —           —           —                             —
+  patient-0059  solo      785  —           —           —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0060  solo      263  —           —           ILTB(3HP)                     3HP
+  patient-0062  solo      202  —           —           ILTB(6H)                      6H
+  patient-0063  solo      175  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0067  mista     248  NTX,PCP     TB          ILTB(3HP)                     3HP
+  patient-0068  solo       60  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+  patient-0069  solo       52  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+  patient-0070  solo       74  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+  patient-0071  solo      328  —           —           ILTB(6H)                      6H
+  patient-0072  solo      143  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0073  solo      265  —           —           ILTB(6H)                      6H
+  patient-0075  solo       20  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+  patient-0078  mista      63  PCP,TB      NTX         NTX2                          SMX/TMP 3x/sem
+  patient-0080  solo      324  —           —           ILTB(3HP)                     3HP
+  patient-0081  solo        —  —           —           —                             —  <<< SOBRE-PRESCRIÇÃO
+  patient-0082  ativa      74  PCP,TB      —           NTX1                          SMX/TMP 1x/dia
+  patient-0083  mista      50  NTX         PCP,TB      PCP2,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0085  solo      256  —           —           ILTB(3HP)                     3HP
+  patient-0086  ativa      92  NTX,PCP,TB  —           —                             —
+  patient-0087  mista      11  TB          NTX,PCP     PCP2,NTX2                     SMX/TMP 3x/sem
+  patient-0088  ativa     112  NTX         —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0089  solo      584  —           —           —                             —
+  patient-0090  ativa      43  TB          —           PCP1,NTX1                     SMX/TMP 1x/dia
+  patient-0092  solo      650  —           —           —                             —
+  patient-0093  ativa     308  PCP         —           ILTB(3HP)                     3HP
+  patient-0094  solo      270  —           —           ILTB(3HP)                     3HP
+  patient-0095  solo      122  —           —           PCP1,ILTB(3HP)                SMX/TMP 3x/sem + 3HP
+  patient-0097  previa    302  —           PCP         ILTB(3HP)                     3HP
+  patient-0098  mista     316  PCP         NTX,TB      ILTB(3HP)                     3HP
+  patient-0100  solo       86  —           —           PCP1,NTX1,ILTB(3HP)           SMX/TMP 1x/dia + 3HP
+
+===============================================================================
+NOTAS
+===============================================================================
+1. Cada MedicationRequest tem medicationCodeableConcept com código ATC.
+   - SMX/TMP: J01EE01 (sulfametoxazol + trimetoprima)
+   - Rifapentina: J04AB05
+   - Isoniazida: J04AC01
+2. Posologia em dosageInstruction.timing.repeat (frequency/period/periodUnit):
+   - 1x/dia: frequency=1, period=1, periodUnit=d
+   - 3x/sem: frequency=3, period=1, periodUnit=wk
+   - 1x/sem: frequency=1, period=1, periodUnit=wk (3HP)
+3. Duração do tratamento ILTB em timing.repeat.boundsDuration:
+   - 3HP: 12 semanas; 6H: 6 meses
+4. doseQuantity em número de comprimidos (SNOMED 732936001 'comprimido').
+5. 3HP = 2 MedicationRequests (rifapentina + isoniazida) por paciente.
+6. 6H = 1 MedicationRequest (isoniazida) por paciente.
+7. SMX/TMP deduplicada: 1 MR por paciente cobre NTX+PCP quando ambos indicados.
+8. Sub-prescrições = indicação presente sem prescrição (testa alertas 'faltante').
+9. Sobre-prescrições = prescrição sem indicação (testa alertas 'desnecessária').
+10. Para avaliar conformidade, o script deve comparar, por paciente,
+    a profilaxia esperada (indicações) vs. a profilaxia prescrita (MRs).
+
+===============================================================================
+FIM DO GABARITO
+===============================================================================
