@@ -6,9 +6,9 @@ A infecção pelo HIV gera, na ausência de tratamento, a deterioração do sist
 
 Antes do advento da terapia antirretroviral, já se fazia uso de antimicrobianos como profilaxia para infecções oportunistas. Essa pode ser primária (prevenir o primeiro episódio da doença) ou secundária (prevenir a recorrência da doença após seu tratamento, até a reconstituição imune). Os esquemas profiláticos variam pouco entre os guias nacionais e internacionais. As diretrizes utilizadas por nossa instituição são as que constam no Protocolo Clínico de Diretrizes Terapêuticas para o HIV, cuja última edição data de 2024. Algumas escolhas, entretanto, diferem desta publicação, a saber:
 
-I. Para a profilaxia secundária tanto da pneumocistose quanto da neurotoxoplasmose, prefere-se o esquema dito 'secundário', com a combinação sulfametoxazol e trimetoprim. A menor quantidade de comprimidos e a maior tolerância a efeitos colaterais tornam a medicação mais favorecida em nosso arsenal terapêutico;
+1. Para a profilaxia secundária tanto da pneumocistose quanto da neurotoxoplasmose, prefere-se o esquema dito 'secundário', com a combinação sulfametoxazol e trimetoprim. A menor quantidade de comprimidos e a maior tolerância a efeitos colaterais tornam a medicação mais favorecida em nosso arsenal terapêutico;
 
-II. Apesar de formalmente indicada, não costumamos iniciar profilaxia para micobacterioses, visto que a reconstituição imune ultrapassa a marca de 50 células/mm³ muito rapidamente com os esquemas terapêuticos mais modernos.
+2. Apesar de formalmente indicada, não costumamos iniciar profilaxia para micobacterioses, visto que a reconstituição imune ultrapassa a marca de 50 células/mm³ muito rapidamente com os esquemas terapêuticos mais modernos.
 
 Ressalte-se também o tratamento da infecção latente pelo _Mycobacterium tuberculosis_, normalmente prescrita mediante a investigação clinicolaboratorial, mas preconizada a pacientes com CD4 abaixo de 350 células/mm³, independente do quadro clínico.
 
@@ -22,9 +22,9 @@ Este é nosso segundo teste com dados clínicos em TI. O presente módulo config
 
 A partir do número de prontuário de um paciente, o programa buscará, nesta ordem:
 
-I. A existência do diagnóstico ativo de infecção pelo HIV;
-II. Confirmando-se o diagnóstico, busca-se os diagnósticos ativos para tuberculose, neurotoxoplasmose e pneumocistose
-III. Diagnósticos ativos de qualquer uma dessas afecções são descartados das recomendações de profilaxia. Diagnósticos prévios ativam a recomendação de profilaxia secundária, ao passo que a ausência de qualquer diagnóstico, presente ou não, de alguma dessas afecções ativa o alerta para profilaxia primária
+1. A existência do diagnóstico ativo de infecção pelo HIV;
+2. Confirmando-se o diagnóstico, busca-se os diagnósticos ativos para tuberculose, neurotoxoplasmose e pneumocistose
+3. Diagnósticos ativos de qualquer uma dessas afecções são descartados das recomendações de profilaxia. Diagnósticos prévios ativam a recomendação de profilaxia secundária, ao passo que a ausência de qualquer diagnóstico, presente ou não, de alguma dessas afecções ativa o alerta para profilaxia primária
 IV. Definida a indicação de profilaxia, busca-se a conformidade com a prescrição. Caso não se tenha prescrito a medicação recomendada pelas diretrizes (no presente dia ou no dia anterior, cuja prescrição costuma ser copiada e ajustada), há um alerta de não conformidade, o qual oferece uma prescrição automatizada para a profilaxia faltante
 
 ## Recursos utilizados:
@@ -33,10 +33,10 @@ O presente módulo é feito em Python, com a biblioteca fhir.resources, criada a
 
 O banco de dados consiste numa pasta local para cada dado FHIR:
 
-I. 'Patient': consta os dados civis, demográficos e institucionais do paciente;
-II. 'Condition': diagnósticos, ativos ou não;
-III. 'Observation': achados clínicos, laboratoriais e de imagem;
-IV. 'Medication Request': medicações prescritas. Há outros recursos FHIR referentes à medicações, mas utilizaremos apenas esse, por ora;
+1. 'Patient': consta os dados civis, demográficos e institucionais do paciente;
+2. 'Condition': diagnósticos, ativos ou não;
+3. 'Observation': achados clínicos, laboratoriais e de imagem;
+4. 'Medication Request': medicações prescritas. Há outros recursos FHIR referentes à medicações, mas utilizaremos apenas esse, por ora;
 
 Ressalte-se a natureza interconectividade desses recursos. Um recurso 'condition' que inclua um diagnóstico sempre referenciará o paciente diagnosticado (recurso 'Patient'), o exame que demonstrou a alteração motivadora do diagnóstico (recurso 'Observation'), por exemplo. Outros recursos, como 'Practitioner', são atrelados a pedidos de exames ou a consultas clínicas. Medicações prescritas também referenciam o paciente e o prescritor. Esse design visa abstrair o mais completamente possível a totalidade do processo clínico para o prontuário eletrônico.
 
