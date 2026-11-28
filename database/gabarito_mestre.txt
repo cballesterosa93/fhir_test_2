@@ -1,0 +1,124 @@
+====================================================================================================
+GABARITO-MESTRE — Dataset sintético HIV / OIs / Profilaxias
+100 pacientes (70 HIV+, 30 HIV-) | referência: 2026-11-27
+
+Legenda das OIs: PCP = pneumonia por P. jirovecii; NTX = neurotoxoplasmose;
+                 TB = tuberculose. HIV = condição base (não conta como OI).
+Legenda das PFX: PCP1/PCP2 = profilaxia 1ª/2ª de PCP (SMX/TMP 3x/sem);
+                 NTX1/NTX2 = profilaxia 1ª/2ª de NTX (SMX/TMP 1x/dia ou 3x/sem);
+                 ILTB(3HP) = rifapentina+isoniazida 1x/sem 12 doses;
+                 ILTB(6H)  = isoniazida 300mg 1x/dia 6 meses.
+Conformidade: CONFORME = prescrição bate com indicação;
+              SUB = sub-prescrição (indicada mas não prescrita);
+              SOBRE = sobre-prescrição (prescrita sem indicação).
+====================================================================================================
+
+patient-0001: João Grilo, HIV positivo (CD4 último=66), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(6H), prescrito: SMX/TMP 1x/dia + 6H, conformidade: CONFORME
+patient-0002: Antonieta de Barros, HIV positivo (CD4 último=412), OIs ativas: —, OIs prévias: NTX, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0003: Fernão de Magalhães, HIV positivo (CD4 último=100), OIs ativas: NTX, OIs prévias: TB, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0004: Maria Bonita, HIV positivo (CD4 último=211), OIs ativas: —, OIs prévias: TB, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0005: Maria Torta, HIV positivo (sem CD4), OIs ativas: —, OIs prévias: PCP, PFX indicadas: nenhuma, prescrito: SMX/TMP 3x/sem, conformidade: SOBRE: SMX/TMP prescrita sem indicação
+patient-0006: Chico Ciência, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0007: Zé Roela, HIV positivo (CD4 último=5), OIs ativas: NTX, OIs prévias: PCP, PFX indicadas: PCP2, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0008: Zumbi dos Palmares, HIV positivo (CD4 último=8), OIs ativas: —, OIs prévias: NTX, TB, PFX indicadas: PCP1, NTX2, ILTB(3HP), prescrito: 3HP, conformidade: SUB: NTX 2ª+PCP 1ª sem prescrição (SMX/TMP 3x/sem)
+patient-0009: Pedro Álvares Cabral, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0010: Maria da Fé, HIV positivo (CD4 último=149), OIs ativas: TB, OIs prévias: NTX, PFX indicadas: PCP1, NTX2, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0011: Maria Mole, HIV positivo (CD4 último=168), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0012: Chico Bento, HIV positivo (sem CD4), OIs ativas: NTX, OIs prévias: —, PFX indicadas: nenhuma, prescrito: SMX/TMP 1x/dia, conformidade: SOBRE: SMX/TMP prescrita sem indicação
+patient-0013: Luísa Mahin, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0014: Ana Néri, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0015: Zé da Manga, HIV positivo (CD4 último=144), OIs ativas: TB, OIs prévias: —, PFX indicadas: PCP1, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0016: Helena Kolody, HIV positivo (CD4 último=4), OIs ativas: TB, OIs prévias: PCP, PFX indicadas: PCP2, NTX1, prescrito: SMX/TMP 1x/dia, conformidade: CONFORME
+patient-0017: Maria Esmeralda, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0018: Rui Barbosa, HIV positivo (CD4 último=593), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0019: Cecília Meireles, HIV positivo (CD4 último=121), OIs ativas: —, OIs prévias: NTX, PCP, PFX indicadas: PCP2, NTX2, ILTB(3HP), prescrito: 3HP, conformidade: SUB: NTX 2ª+PCP 2ª sem prescrição (SMX/TMP 3x/sem)
+patient-0020: Dandara, HIV positivo (CD4 último=182), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0021: Pero Vaz de Caminha, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0022: Maria Fumaça, HIV positivo (CD4 último=554), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0023: Maria Compadecida, HIV positivo (CD4 último=1244), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0024: João das Couves, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0025: Adalgisa Nery, HIV positivo (CD4 último=8), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(6H), prescrito: SMX/TMP 1x/dia + 6H, conformidade: CONFORME
+patient-0026: Narcisa Amália, HIV positivo (CD4 último=1331), OIs ativas: —, OIs prévias: PCP, TB, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0027: Bárbara Heliodora, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0028: Zé Carneiro, HIV positivo (CD4 último=49), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+patient-0029: José de Anchieta, HIV positivo (CD4 último=262), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0030: Aleijadinho, HIV positivo (CD4 último=530), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0031: Sicrano de Tal, HIV positivo (CD4 último=22), OIs ativas: PCP, OIs prévias: —, PFX indicadas: NTX1, ILTB(6H), prescrito: SMX/TMP 1x/dia + 6H, conformidade: CONFORME
+patient-0032: Maria Perpétua, HIV positivo (CD4 último=562), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0033: Zé das Couves, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0034: Zé da Silva, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0035: Maria Benedita, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0036: Frei Caneca, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0037: Carolina Maria de Jesus, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0038: Zé Pilintra, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0039: Tomé de Sousa, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0040: Júlia Lopes de Almeida, HIV positivo (sem CD4), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0041: Carlota Joaquina, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0042: Maria Cumbuca, HIV positivo (CD4 último=88), OIs ativas: NTX, TB, OIs prévias: —, PFX indicadas: PCP1, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0043: Duque de Caxias, HIV positivo (CD4 último=744), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0044: Princesa Isabel, HIV positivo (CD4 último=86), OIs ativas: PCP, OIs prévias: NTX, PFX indicadas: NTX2, ILTB, prescrito: SMX/TMP 3x/sem, conformidade: SUB: ILTB sem prescrição (3HP/6H)
+patient-0045: Castro Alves, HIV positivo (CD4 último=127), OIs ativas: —, OIs prévias: NTX, PCP, TB, PFX indicadas: PCP2, NTX2, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0046: Machado de Assis, HIV positivo (CD4 último=500), OIs ativas: —, OIs prévias: NTX, PFX indicadas: nenhuma, prescrito: 3HP, conformidade: SOBRE: 3HP prescrita sem indicação
+patient-0047: Maria Quitéria, HIV positivo (CD4 último=1457), OIs ativas: NTX, PCP, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0048: Cora Coralina, HIV positivo (CD4 último=378), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0049: Maria Esmola, HIV positivo (CD4 último=682), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0050: Carmen Miranda, HIV positivo (CD4 último=61), OIs ativas: —, OIs prévias: TB, PFX indicadas: PCP1, NTX1, ILTB, prescrito: SMX/TMP 1x/dia, conformidade: SUB: ILTB sem prescrição (3HP/6H)
+patient-0051: João de Barro, HIV positivo (CD4 último=466), OIs ativas: PCP, OIs prévias: TB, PFX indicadas: nenhuma, prescrito: SMX/TMP 3x/sem, conformidade: SOBRE: SMX/TMP prescrita sem indicação
+patient-0052: Tiradentes, HIV positivo (CD4 último=193), OIs ativas: NTX, TB, OIs prévias: PCP, PFX indicadas: PCP2, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0053: Américo Vespúcio, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0054: Zé Bonifácio, HIV positivo (CD4 último=248), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0055: Mem de Sá, HIV positivo (CD4 último=728), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0056: Bertha Lutz, HIV positivo (CD4 último=166), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0057: Barão de Mauá, HIV positivo (sem CD4), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0058: João Cara-de-Pau, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0059: João Sem Medo, HIV positivo (CD4 último=785), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: 3HP, conformidade: SOBRE: 3HP prescrita sem indicação
+patient-0060: Maria Ninguém, HIV positivo (CD4 último=263), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0061: Maria Bola, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0062: Zé Carijó, HIV positivo (CD4 último=202), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(6H), prescrito: 6H, conformidade: CONFORME
+patient-0063: Nísia Floresta, HIV positivo (CD4 último=175), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0064: Maria Gorda, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0065: Bibi Ferreira, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0066: Maria Eulália, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0067: Tarsila do Amaral, HIV positivo (CD4 último=248), OIs ativas: NTX, PCP, OIs prévias: TB, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0068: Chica da Silva, HIV positivo (CD4 último=60), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+patient-0069: Filomena de Tal, HIV positivo (CD4 último=52), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+patient-0070: Maria Balbina, HIV positivo (CD4 último=74), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+patient-0071: Rita Lobato, HIV positivo (CD4 último=328), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(6H), prescrito: 6H, conformidade: CONFORME
+patient-0072: Maria Zefinha, HIV positivo (CD4 último=143), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0073: Fernão Dias Paes, HIV positivo (CD4 último=265), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(6H), prescrito: 6H, conformidade: CONFORME
+patient-0074: Dona Beija, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0075: Chiquinha Gonzaga, HIV positivo (CD4 último=20), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+patient-0076: Maria Filomena, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0077: Maria Passarinho, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0078: Beltrano de Tal, HIV positivo (CD4 último=63), OIs ativas: PCP, TB, OIs prévias: NTX, PFX indicadas: NTX2, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0079: João Ninguém, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0080: Zé Bigorna, HIV positivo (CD4 último=324), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0081: Maria Zilda, HIV positivo (sem CD4), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: 3HP, conformidade: SOBRE: 3HP prescrita sem indicação
+patient-0082: Anita Garibaldi, HIV positivo (CD4 último=74), OIs ativas: PCP, TB, OIs prévias: —, PFX indicadas: NTX1, prescrito: SMX/TMP 1x/dia, conformidade: CONFORME
+patient-0083: Fulano de Tal, HIV positivo (CD4 último=50), OIs ativas: NTX, OIs prévias: PCP, TB, PFX indicadas: PCP2, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0084: Fernão de Noronha, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0085: Maria da Penha, HIV positivo (CD4 último=256), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0086: Henriqueta Lisboa, HIV positivo (CD4 último=92), OIs ativas: NTX, PCP, TB, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0087: Maria das Couves, HIV positivo (CD4 último=11), OIs ativas: TB, OIs prévias: NTX, PCP, PFX indicadas: PCP2, NTX2, prescrito: SMX/TMP 3x/sem, conformidade: CONFORME
+patient-0088: Zé da Estiva, HIV positivo (CD4 último=112), OIs ativas: NTX, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0089: João Bidu, HIV positivo (CD4 último=584), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0090: Antônio Raposo Tavares, HIV positivo (CD4 último=43), OIs ativas: TB, OIs prévias: —, PFX indicadas: PCP1, NTX1, prescrito: SMX/TMP 1x/dia, conformidade: CONFORME
+patient-0091: Martim Afonso de Sousa, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0092: Maria Sapeca, HIV positivo (CD4 último=650), OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma, prescrito: nenhuma, conformidade: CONFORME (sem indicação, sem prescrição)
+patient-0093: Manuel da Nóbrega, HIV positivo (CD4 último=308), OIs ativas: PCP, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0094: Tonhão da Esquina, HIV positivo (CD4 último=270), OIs ativas: —, OIs prévias: —, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0095: Tião Macalé, HIV positivo (CD4 último=122), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, ILTB(3HP), prescrito: SMX/TMP 3x/sem + 3HP, conformidade: CONFORME
+patient-0096: Dona Cabeça, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0097: Gregório de Matos, HIV positivo (CD4 último=302), OIs ativas: —, OIs prévias: PCP, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0098: Domingos Jorge Velho, HIV positivo (CD4 último=316), OIs ativas: PCP, OIs prévias: NTX, TB, PFX indicadas: ILTB(3HP), prescrito: 3HP, conformidade: CONFORME
+patient-0099: Dona Leopoldina, HIV negativo, OIs ativas: —, OIs prévias: —, PFX indicadas: nenhuma (HIV-), prescrito: nenhuma, conformidade: CONFORME
+patient-0100: Zé Ninguém, HIV positivo (CD4 último=86), OIs ativas: —, OIs prévias: —, PFX indicadas: PCP1, NTX1, ILTB(3HP), prescrito: SMX/TMP 1x/dia + 3HP, conformidade: CONFORME
+
+====================================================================================================
+SUMÁRIO
+  Total de pacientes: 100
+  HIV+: 70 | HIV-: 30
+  Conformes: 90
+  Com sub-prescrição: 4
+  Com sobre-prescrição: 6
+====================================================================================================
