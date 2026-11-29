@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import sys
+import time
 
 from fhir.resources.R4B.bundle import Bundle
 from fhir.resources.R4B.condition import Condition
@@ -51,13 +52,14 @@ def check_cd4(patient_id: str):
     """Uma vez que o paciente é PVHA, verificar se ele possui exames de CD4"""
 
     query = path_observation/"observations_cd4_bundle.json"
+    resultados = []
 
     with open(query, "r") as lista:
         bundle = Bundle(**json.load(lista))
         for entry in bundle.entry:
             if entry.resource.subject.reference == f"Patient/{patient_id}" and entry.resource.code.coding[0].code == "2060-9":
-                return entry.resource.valueQuantity.value
-        return None
+                resultados.append((entry.resource.valueQuantity.value, entry.resource.effectiveDateTime))
+        return resultados if resultados else None
 
 if __name__ == "__main__":
     try:
@@ -69,7 +71,8 @@ if __name__ == "__main__":
                 cd4 = check_cd4(patient)
                 print(f"O paciente é PVHA")
                 if cd4 is not None:
-                    print(f"O paciente possui exame de CD4: {cd4} células/mm³")
+                    for item in cd4:
+                        print(f"Exame de CD4 realizado em {item[1]}: {item[0]} células/mm³")
                 else:
                     print("O paciente não possui exame de CD4.")
             else:
